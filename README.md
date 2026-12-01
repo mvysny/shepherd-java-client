@@ -1,5 +1,14 @@
 # Shepherd Java Client
 
+> [!IMPORTANT]
+> **Archived on 2026-12-01; this repo is read-only.** Its code continues in
+> [shepherd-traefik](https://github.com/mvysny/shepherd-traefik), which now holds the API, the CLI and
+> Shepherd Web side by side with the platform itself. Open new issues and pull requests there.
+>
+> This repo stays the admin of [Vaadin Shepherd](https://github.com/mvysny/shepherd) on Kubernetes
+> until that platform retires: the `kubernetes` container system lives only here. For Shepherd
+> Traefik, follow shepherd-traefik's own README rather than this one.
+
 Provides a nice Java API library and a Java CLI (Command-line interface) client
 for [Vaadin Shepherd](https://github.com/mvysny/shepherd)
 and [Vaadin Shepherd Traefik](https://github.com/mvysny/shepherd-traefik)

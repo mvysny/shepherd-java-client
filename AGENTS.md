@@ -27,6 +27,7 @@ Every fact lives in exactly one of these; the others link to it.
 
 ## Invariants
 
+- **Archived on GitHub on 2026-12-01: change this repo only to patch Shepherd Kubernetes' admin, after unarchiving it.** The code continues in shepherd-traefik, which dropped the `kubernetes` container system, so this repo stays that platform's admin until it retires.
 - **Every create/update runs `ShepherdClient.validate` before touching disk, Jenkins or containers.** Skip it and the memory quota overcommits the host.
 - **The project JSON under `/etc/shepherd/java/projects/` is the source of truth.** Kubernetes YAML, Docker state and the Jenkins job are derived from it; the flows are in architecture.md.
 - **A Jenkins job's name is the `ProjectId`.** Builds, logs and the queue are looked up by it.
